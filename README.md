@@ -28,4 +28,4 @@ flutter analyze
 flutter test
 ```
 
-Estado: código fuente preparado; compilación y pruebas Flutter pendientes de ejecutar en un entorno con el SDK instalado. El proyecto incluye un test de navegación.
+Estado: compilación web correcta con Flutter 3.50.2 y prueba de navegación aprobada. Las capturas reales de la aplicación ejecutada en Chrome están en la carpeta evidencias.
